@@ -1,0 +1,251 @@
+/* Reset begins */
+/* Box sizing rules */
+*,
+*::before,
+*::after {
+  padding: 0;
+  margin: 0;
+}
+
+/* Prevent font size inflation */
+html {
+  -moz-text-size-adjust: none;
+  -webkit-text-size-adjust: none;
+  text-size-adjust: none;
+}
+
+/* Remove default margin in favour of better control in authored CSS */
+body,
+h1,
+h2,
+h3,
+h4,
+p,
+figure,
+blockquote,
+dl,
+dd {
+  margin-block-end: 0;
+}
+
+/* Remove list styles on ul, ol elements with a list role, which suggests default styling will be removed */
+ul[role="list"],
+ol[role="list"] {
+  list-style: none;
+}
+
+/* Set core body defaults */
+body {
+  min-height: 100vh;
+  line-height: 1.5;
+  margin: 0;
+}
+
+/* Set shorter line heights on headings and interactive elements */
+h1,
+h2,
+h3,
+h4,
+button,
+input,
+label {
+  line-height: 1.1;
+}
+
+/* Balance text wrapping on headings */
+h1,
+h2,
+h3,
+h4 {
+  text-wrap: balance;
+}
+
+/* A elements that don't have a class get default styles */
+a:not([class]) {
+  text-decoration-skip-ink: auto;
+  color: currentColor;
+}
+
+/* Make images easier to work with */
+img,
+picture {
+  max-width: 100%;
+  display: block;
+}
+
+/* Inherit fonts for inputs and buttons */
+input,
+button,
+textarea,
+select {
+  font-family: inherit;
+  font-size: inherit;
+}
+
+/* Make sure textareas without a rows attribute are not tiny */
+textarea:not([rows]) {
+  min-height: 10em;
+}
+
+/* Anything that has been anchored to should have extra scroll margin */
+:target {
+  scroll-margin-block: 5ex;
+}
+/* Reset ends */
+
+body {
+  background-color: whitesmoke;
+  font-family: "Young Serif", "Roboto Condensed", sans-serif;
+  background-color: #fff9f0;
+  display: flex;
+  flex-direction: column;
+  font-size: 20px;
+}
+
+nav,
+button {
+  cursor: pointer;
+}
+
+#home-nav,
+#menu-nav,
+#about-nav {
+  text-decoration: none;
+  background-image: linear-gradient(white, white);
+  background-repeat: no-repeat;
+  background-size: 0% 3px;
+  background-position: left bottom;
+  transition: background-size 0.3s ease, transform 0.3s ease;
+}
+
+#home-nav:hover,
+#menu-nav:hover,
+#about-nav:hover {
+  background-size: 100% 3px;
+  transform: scale(1.2);
+}
+
+#content {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+}
+
+.logo {
+  width: 60px;
+}
+
+.top-bar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 20px;
+  padding: clamp(12px, 20px, 36px) clamp(25px, 100px, 100px);
+  height: clamp(100px, 150px, 250px);
+  background-color: #d41111;
+}
+
+.top-bar > div {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 20px;
+}
+
+.top-bar-logo-title {
+  display: flex;
+}
+
+.order-btn {
+  color: white;
+  background-color: #d41111;
+  border: none;
+  padding: 10px 30px;
+  border-radius: 7px;
+  width: clamp(100px, 200px, 300px);
+  height: clamp(12px, 36px, 40px);
+  transition: background-color 0.3s ease, transform 0.3s ease;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  transition: background-color 0.3s ease;
+}
+
+.order-btn:hover {
+  background-color: #b40e0e;
+}
+
+.home-screen-food-img {
+  height: 300px;
+}
+
+#home-screen-container {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  width: 100%;
+  flex: 1;
+}
+.text-wrapper {
+  display: flex;
+  flex-direction: column;
+  gap: clamp(10px, 2vw, 30px);
+  width: clamp(200px, 50vw, 600px);
+}
+
+.home-screen-title {
+  color: #d41111;
+  font-size: 3em;
+}
+
+.home-screen-subtitle {
+  font-weight: lighter;
+  font-size: 1.5em;
+}
+
+.title {
+  margin: 30px;
+  text-align: center;
+}
+
+.menu-item-img {
+  height: 100px;
+}
+
+.menu-card {
+  display: flex;
+  justify-content: space-between;
+  background-color: #fbf5da;
+  border-radius: 10px;
+  padding: 20px;
+  margin: 10px;
+  width: 500px;
+  height: 150px;
+}
+
+.menu-card-text {
+  max-width: 450px;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-evenly;
+}
+
+#menu-screen-container {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 20px;
+}
+
+.about-us {
+  padding: 10px 40px;
+}
+
+#menu-card-container {
+  display: flex;
+  flex-wrap: wrap;
+  flex-direction: row;
+  justify-content: center;
+  align-items: center;
+  max-width: 1500px;
+}
